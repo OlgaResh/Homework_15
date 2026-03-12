@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modern Landing Page</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+
+  <body
+    class="bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 min-h-screen text-white"
+  >
+    <nav class="flex justify-between items-center p-6 max-w-6xl mx-auto">
+      <h1 class="text-2xl font-bold">MySite</h1>
+
+      <div class="space-x-6 hidden md:block">
+        <a href="#" class="hover:text-yellow-300">Home</a>
+        <a href="#" class="hover:text-yellow-300">Features</a>
+        <a href="#" class="hover:text-yellow-300">Contact</a>
+      </div>
+    </nav>
+
+    <section class="text-center mt-20 px-6">
+      <h2 class="text-5xl font-bold mb-6">
+        Створи сучасний сайт з Tailwind CSS
+      </h2>
+
+      <p class="text-lg max-w-xl mx-auto mb-10 opacity-90">
+        Це приклад landing page створеної з Tailwind. Простий дизайн, анімації
+        та сучасний стиль.
+      </p>
+
+      <div class="space-x-4">
+        <button
+          class="bg-yellow-400 text-black px-6 py-3 rounded-lg font-semibold hover:scale-110 transition"
+        >
+          Почати
+        </button>
+
+        <button
+          class="border border-white px-6 py-3 rounded-lg hover:bg-white hover:text-black transition"
+        >
+          Дізнатись більше
+        </button>
+      </div>
+    </section>
+
+    <section class="mt-32 max-w-6xl mx-auto px-6 grid md:grid-cols-3 gap-8">
+      <div
+        class="bg-white text-black p-6 rounded-xl shadow-lg hover:scale-105 transition"
+      >
+        <h3 class="text-xl font-bold mb-3">⚡ Швидкість</h3>
+        <p>Tailwind дозволяє створювати сайти дуже швидко.</p>
+      </div>
+
+      <div
+        class="bg-white text-black p-6 rounded-xl shadow-lg hover:scale-105 transition"
+      >
+        <h3 class="text-xl font-bold mb-3">🎨 Дизайн</h3>
+        <p>Гнучка система стилів для сучасного UI.</p>
+      </div>
+
+      <div
+        class="bg-white text-black p-6 rounded-xl shadow-lg hover:scale-105 transition"
+      >
+        <h3 class="text-xl font-bold mb-3">📱 Адаптивність</h3>
+        <p>Сайт автоматично працює на телефоні та комп'ютері.</p>
+      </div>
+    </section>
+
+    <footer class="text-center mt-32 pb-10 opacity-80">
+      <p>© 2026 My Tailwind Project</p>
+    </footer>
+  </body>
+</html>
